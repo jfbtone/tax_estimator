@@ -9,9 +9,9 @@ import {ZamaEthereumConfig} from "@fhevm/solidity/config/ZamaConfig.sol";
 /// @dev All calculations are performed on encrypted data
 contract HiddenTaxEstimator is ZamaEthereumConfig {
     // Default values (can be overridden by user settings)
-    uint32 public constant DEFAULT_TAX_RATE_BPS = 2000; // 20%
+    uint32 public constant DEFAULT_TAX_RATE_BPS = 2000; // 20% in basis points
     uint32 public constant DEFAULT_MIN_TAXABLE_THRESHOLD = 50000;
-    uint32 public constant MIN_TAX_DUE_THRESHOLD = 1000;
+    uint32 public constant MIN_TAX_DUE_THRESHOLD = 1000; // Minimum tax due for compliance
 
     // User data structure
     struct UserTaxData {
