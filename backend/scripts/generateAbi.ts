@@ -3,6 +3,8 @@
  * Automatically scans all deployment directories and fetches existing deployments
  * Skips networks that are not deployed
  * Supports Sepolia network (chainId: 11155111)
+ * 
+ * Run with: npm run genabi
  */
 
 import * as fs from "fs";
